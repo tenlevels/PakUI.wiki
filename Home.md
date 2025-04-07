@@ -1,15 +1,5 @@
 Welcome to the PakUI wiki!
 
-## FOR PEOPLE THAT HAVE DABBLED IN OTHER CFW BEFORE PAKUI
-
-Before installing PakUI please **flash stock firmware first to save you from possible headaches**.
-
-You have to flash this [SD Recovery](https://github.com/trimui/firmware_brick/releases/download/v1.0.6-20241215/sd_recovery_BRICK_tg3040_v1.0.6_20241215.zip) to an SD card using Rufus, dd, Balena Etcher or whatever is convenient (it will erase everything on the card so backup first), stick it in your device, turn it on and wait for the process to end.
- 
-When it is finished your Brick will be powered off. Take the SD card out, format it to a large FAT32 partition (again using Rufus or whatever you're comfortable) and follow the proper PakUI instructions below. 
-
-This will ensure you're not carrying anything from Trimui_ex, NextUI, spruceOS, Crossmix, etc, to the new installation and avoid weird issues with busybox, WiFi, sound, LEDs etc.
-
 ## Installation
 
 To get started with PakUI:
@@ -34,3 +24,13 @@ Unzip the entire release package—**do not unzip individual folders inside**. M
    Insert the SD card into your TrimUI Brick or TrimUI Smart Pro, then power on your device and let the magic happen!
 
 It's that simple—enjoy and happy gaming!
+
+## FOR PEOPLE THAT HAVE DABBLED IN OTHER CFW BEFORE PAKUI
+
+Before installing PakUI please **flash stock firmware first to save you from possible headaches**.
+
+You have to flash this [SD Recovery](https://github.com/trimui/firmware_brick/releases/download/v1.0.6-20241215/sd_recovery_BRICK_tg3040_v1.0.6_20241215.zip) to an SD card using Rufus, dd, Balena Etcher or whatever is convenient (it will erase everything on the card so backup first), stick it in your device, turn it on and wait for the process to end.
+ 
+When it is finished your Brick will be powered off. Take the SD card out, format it to a large FAT32 partition (again using Rufus or whatever you're comfortable) and follow the proper PakUI instructions below. 
+
+This will ensure you're not carrying anything from Trimui_ex, NextUI, spruceOS, Crossmix, etc, to the new installation and avoid weird issues with busybox, WiFi, sound, LEDs etc.
