@@ -25,7 +25,21 @@ Unzip the entire release package—**do not unzip individual folders inside**. M
 
 It's that simple—enjoy and happy gaming!
 
-## FOR PEOPLE THAT HAVE DABBLED IN OTHER CFW BEFORE PAKUI
+## Updating to a new Release
+
+**Option 1: Fresh Install (Recommended)**
+* Format a fresh SD card to FAT32
+* Extract the entire PakUI v1.2 package to your card
+* Follow the standard installation instructions
+
+**Option 2: Keep Your Files**
+* Back up your SD card
+* You can keep your Roms, Bios, Saves, and userdata folders
+* **Important:** BitPal is updated and located in the Roms folder - allow these files to be overwritten (Windows) or merged (Mac) when prompted
+* **Warning for Emulator Sort users:** If you've used Emulator Sort or renamed your ROM folders, you'll need to rename the new version of BitPal's folders to match your custom folder structure
+* Extract the PakUI v1.2 package and replace all other files
+
+## Did you dabble with other CFW before?
 
 Before installing PakUI please **flash stock firmware first to save you from possible headaches**.
 
