@@ -30,6 +30,8 @@ Welcome to the PakUI wiki!
   - Your SD card should contain ONLY the PakUI release files and the firmware file
   - Do not add any other files or folders before completing the installation
 
+![PakUI_install_files](https://github.com/user-attachments/assets/984784e4-b5f2-4a50-bf09-8519d0706383)
+
 ### Step 2: Add Firmware File (REQUIRED FOR FIRST-TIME INSTALLATION)
 - ⚠️ **THIS STEP IS MANDATORY FOR FIRST-TIME USERS**
 - Locate the Firmware folder in the release package
